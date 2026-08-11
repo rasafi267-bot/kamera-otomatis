@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Monitor Kamera</title><link rel="stylesheet" href="style.css">
+</head>
+<body class="monitor-page">
+<div class="monitor">
+<header>
+<strong>🖥️ MONITOR KAMERA</strong><span id="status">Membuat sesi...</span>
+</header>
+<section class="screen"><video id="remoteVideo" autoplay playsinline></video>
+<div id="waiting">Menunggu HP terhubung...</div></section>
+<div class="panel">
+<label>Link kamera:</label>
+<input id="shareLink" readonly>
+<button id="copy">📋 Salin Link</button>
+<button id="wa">💬 Kirim WhatsApp</button>
+<button id="full">⛶ Fullscreen</button>
+</div>
+</div>
+<script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
+<script src="app.js"></script>
+</body></html>
